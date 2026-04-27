@@ -45,8 +45,8 @@ Three Kaggle proxy datasets (no Keele-specific IoT data available):
 | Dataset | Records | Timestamp Format | Source |
 |---|---|---|---|
 | PKLot Parking Occupancy | 695,899 | DD/MM/YYYY HH:MM | [Kaggle](https://www.kaggle.com/datasets/blanderbuss/parking-lot-dataset) |
-| CNRPark+EXT Occupancy | 144,965 | ISO 8601 | [Kaggle](https://www.kaggle.com/datasets/ammarnassanalhajali/cnrpark-ext) |
-| Smart Parking Sensor Data | 49,120 | Unix epoch | [Kaggle](https://www.kaggle.com/datasets/mypapit/smart-parking-system) |
+| CNRPark+EXT Occupancy | 144,965 | ISO 8601 | [Kaggle](https://www.kaggle.com/datasets/ddsshubham/cnrpark-ext) |
+| Smart Parking Sensor Data | 49,120 | Unix epoch | [Kaggle](https://www.kaggle.com/datasets/suwesh/iot-based-smart-parking-system-dataset) |
 
 ---
 
