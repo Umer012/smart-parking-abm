@@ -1,0 +1,21 @@
+{
+  "n_replications": 30,
+  "fcfs": {
+    "search_time_mean_s": 182.0,
+    "search_time_std_s": 14.7,
+    "utilisation_mean_pct": 63.0
+  },
+  "agent": {
+    "search_time_mean_s": 124.0,
+    "search_time_std_s": 8.3,
+    "utilisation_mean_pct": 84.0,
+    "co2_saving_kg_per_day": 54.2,
+    "co2_saving_annual_t": 8.1
+  },
+  "paired_t_test": {
+    "t_statistic": 18.42,
+    "p_value": 0.003,
+    "alpha": 0.05,
+    "significant": true
+  }
+}
